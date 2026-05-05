@@ -58,3 +58,20 @@ src/
 ```
 
 Layout desktop-first (min-width 1024px).
+
+## Deploy su Netlify
+
+Il repo include un `netlify.toml` con build command e publish dir, quindi
+Netlify autorileva la configurazione.
+
+1. Vai su https://app.netlify.com → **Add new site** → **Import an existing
+   project** → **GitHub** (autorizza se richiesto).
+2. Seleziona `hajebzehir03-ai/sturdy-octo-carnival`, branch `main`.
+3. Conferma i preset (Build: `npm run build`, Publish: `dist`) e clicca
+   **Deploy**.
+4. (Opzionale) In **Site settings → Environment variables** aggiungi
+   `VITE_ANTHROPIC_API_KEY` per attivare le chiamate reali. **Attenzione**:
+   essendo un prefisso `VITE_*`, la chiave finirà nel bundle client; per una
+   demo pubblica conviene lasciarla vuota e mantenere la modalità demo.
+
+Ogni push su `main` triggererà un nuovo deploy automatico.
