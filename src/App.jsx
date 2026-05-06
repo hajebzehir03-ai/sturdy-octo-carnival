@@ -8,7 +8,7 @@ import EventForm from './components/Calendar/EventForm.jsx'
 import ChatPanel from './components/Chat/ChatPanel.jsx'
 import Button from './components/ui/Button.jsx'
 import { listThreads } from './lib/gmail.js'
-import { ToastProvider } from './hooks/useToast.js'
+import { ToastProvider } from './hooks/useToast.jsx'
 
 // Vista principale a 3 colonne: sidebar, contenuto, chat
 function Shell() {
